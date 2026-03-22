@@ -1,0 +1,14 @@
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.AssemblyInfoInputs.cache
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.AssemblyInfo.cs
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.csproj.CoreCompileInputs.cache
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\bin\Debug\net10.0\ControleDeProdutos.exe
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\bin\Debug\net10.0\ControleDeProdutos.deps.json
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\bin\Debug\net10.0\ControleDeProdutos.runtimeconfig.json
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\bin\Debug\net10.0\ControleDeProdutos.dll
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\bin\Debug\net10.0\ControleDeProdutos.pdb
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.dll
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\refint\ControleDeProdutos.dll
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.pdb
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ControleDeProdutos.genruntimeconfig.cache
+C:\Users\Gabriel Duarte\Desktop\Facul\2TDSPW\Advanced Business Dev w .NET\ControleDeProdutos\ControleDeProdutos\obj\Debug\net10.0\ref\ControleDeProdutos.dll
